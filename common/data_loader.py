@@ -1,10 +1,10 @@
 import pandas as pd
 
-#loading in trainnig,validation, and testing data.
+#loading in trainig,validation, and testing data.
 def load_data():
-    train = pd.read_csv("data/p1_swansf.csv")
-    val = pd.read_csv("data/p2_swansf.csv")
-    test = pd.read_csv("data/p3_swansf.csv")
+    train = pd.read_csv("../../data/p1_swansf.csv")
+    val = pd.read_csv("../../data/p2_swansf.csv")
+    test = pd.read_csv("../../data/p3_swansf.csv")
 
     #seperate features from target and exclude start/end
     X_train = train.drop(columns=["label", "start", "end"])
